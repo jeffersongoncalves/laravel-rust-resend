@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-resend"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Resend API client for Laravel for Rust: emails, batch, domains, API keys, audiences, contacts, segments, broadcasts, templates and webhooks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-resend"
+keywords = ["laravel", "resend", "email", "transactional-email", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
