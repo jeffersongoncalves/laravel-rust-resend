@@ -2,6 +2,10 @@
 
 # Laravel Rust Resend
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-resend?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-resend/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-resend/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-resend/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-resend?style=flat-square)](LICENSE.md)
+
 [Resend](https://resend.com/) API client for [Laravel for Rust](https://laravel.com/rust): emails, batch sends, domains, API keys, audiences, contacts, segments, broadcasts, templates and webhooks.
 
 Rust port of [jeffersongoncalves/laravel-resend](https://github.com/jeffersongoncalves/laravel-resend). The resource objects are flattened into methods (`emails().send()` → `send_email()`); failures are `Err` with Resend's status and message.
