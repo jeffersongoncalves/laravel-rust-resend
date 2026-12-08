@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-resend](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-resend = { git = "https://github.com/jeffersongoncalves/laravel-rust-resend" }
+laravel-rust-resend = "0.1"
 ```
 
 ```rust
