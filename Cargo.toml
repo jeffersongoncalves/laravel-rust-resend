@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-resend"
+name = "jeffersongoncalves-laravel-rust-resend"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Resend API client for Laravel for Rust: emails, batch, domains, A
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-resend"
 keywords = ["laravel", "resend", "email", "transactional-email", "api-client"]
+
+[lib]
+name = "laravel_rust_resend"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
